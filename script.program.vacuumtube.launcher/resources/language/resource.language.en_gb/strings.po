@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Launcher"
+msgstr "Launcher"
+
+msgctxt "#30001"
+msgid "Configure the VacuumTube launch command and arguments."
+msgstr "Configure the VacuumTube launch command and arguments."
+
+msgctxt "#30002"
+msgid "Launch options"
+msgstr "Launch options"
+
+msgctxt "#30003"
+msgid "Launch command (optional)"
+msgstr "Launch command (optional)"
+
+msgctxt "#30004"
+msgid "Leave blank to detect the yay launcher, Flatpak or AppImage. For a custom install, enter a command such as: startvacuumtube"
+msgstr "Leave blank to detect the yay launcher, Flatpak or AppImage. For a custom install, enter a command such as: startvacuumtube"
+
+msgctxt "#30005"
+msgid "Launch arguments"
+msgstr "Launch arguments"
+
+msgctxt "#30006"
+msgid "Arguments passed to VacuumTube. Full-screen is recommended so closing the app returns cleanly to Kodi."
+msgstr "Arguments passed to VacuumTube. Full-screen is recommended so closing the app returns cleanly to Kodi."
